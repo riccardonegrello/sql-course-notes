@@ -12,5 +12,4 @@ Databases used: `MyDatabase` (customers, orders) and `SalesDB` (Sales schema).
 | `05_set_operators.sql` | UNION, UNION ALL, EXCEPT, INTERSECT |
 | `06_string_functions.sql` | CONCAT, LOWER/UPPER, TRIM, REPLACE, LEN, LEFT/RIGHT, SUBSTRING |
 | `07_number_functions.sql` | ROUND, ABS |
-
-Next: date and time functions.
+| `08_date_time_functions.sql` | GETDATE, DATEPART/DATENAME/DATETRUNC, EOMONTH, FORMAT, CONVERT/CAST, DATEADD/DATEDIFF, ISDATE |
